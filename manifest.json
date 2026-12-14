@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ab.lid-keep-awake",
+  "name": "Lid Keep-Awake",
+  "version": "1.0.0",
+  "author": "ab",
+  "license": "MIT",
+  "description": "Toggle keeping the laptop running with the lid closed; suspends at under 15% battery while the lid is shut",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Lid Keep-Awake",
+    "description": "Left-click toggles running with the lid closed. While on and the lid is shut, suspends below 15% battery instead of running to empty",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

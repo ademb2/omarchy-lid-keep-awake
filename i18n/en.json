@@ -1,0 +1,16 @@
+{
+  "title": "Lid Keep-Awake",
+  "statusOn": "On — keeps running with the lid closed",
+  "statusOff": "Off — closing the lid suspends as usual",
+  "battery": "Battery: %1%",
+  "batteryDischarging": "Battery: %1% · discharging",
+  "batteryUnknown": "Battery: unknown",
+  "rule": "While on, suspends below %1% battery if the lid is shut — instead of running until empty.",
+  "hint": "Left-click the icon to toggle · Right-click for this card",
+  "tooltipOn": "Lid keep-awake on — click to turn off",
+  "tooltipOff": "Lid keep-awake off — click to turn on",
+  "busy": "Working…",
+  "errorStart": "Could not start the lid inhibitor.",
+  "errorStop": "Could not stop the lid inhibitor.",
+  "errorSuspend": "Could not suspend."
+}
